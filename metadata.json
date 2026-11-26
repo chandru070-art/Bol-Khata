@@ -1,0 +1,6 @@
+{
+  "name": "Bol Khata",
+  "description": "Voice-first udhaar credit ledger for Indian shopkeepers in Tamil, Hindi, and English.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
